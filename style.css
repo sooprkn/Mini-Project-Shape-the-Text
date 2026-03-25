@@ -1,0 +1,13 @@
+h1 {
+  color: purple;
+  font-family: 'Arial', sans-serif;
+  text-align: center;
+  letter-spacing: 3px;
+}
+
+p {
+    color: blue;
+    font-family: Gill Sans MT, sans-serif;
+    text-align: left;
+    letter-spacing: 10px;
+}
