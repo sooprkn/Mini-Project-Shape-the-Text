@@ -1,13 +1,22 @@
-h1 {
-  color: purple;
-  font-family: 'Arial', sans-serif;
+body {
+  background-color: #f8f8f8;
   text-align: center;
-  letter-spacing: 3px;
+  font-family: 'Poppins', sans-serif;
+  padding: 80px;
 }
 
-p {
-    color: blue;
-    font-family: Gill Sans MT, sans-serif;
-    text-align: left;
-    letter-spacing: 10px;
+.poster {
+  background-color: #6ec5be;
+  border-radius: 25px;
+  padding: 40px;
+  width: 500px;
+  margin: 0 auto;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.poster h1 {
+  color:#ff6600;
+  font-size: 30px;
+  font-weight: 500;
+  margin-bottom: 50px;
 }
