@@ -1,1 +1,2 @@
-# Mini-Project-Shape-the-Text
+Page makeover
+
